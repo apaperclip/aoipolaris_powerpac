@@ -1,0 +1,11 @@
+{
+  "identity": {
+    "domain": "polaris_powerpac",
+    "title": "Polaris PowerPAC Library",
+    "prefix": "PolarisPowerpac",
+    "owner": "apaperclip",
+    "repository": "polaris_powerpac_library",
+    "author": "apaperclip"
+  },
+  "skipped": ["readme-seals"]
+}

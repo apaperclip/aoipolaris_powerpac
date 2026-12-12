@@ -1,6 +1,6 @@
 # GitHub Codespaces Development Guide
 
-Integration blueprint is fully compatible with GitHub Codespaces for cloud-based development.
+Polaris PowerPAC Library is fully compatible with GitHub Codespaces for cloud-based development.
 
 ## Quick Start
 

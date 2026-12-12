@@ -1,7 +1,7 @@
 {
-  "name": "Integration blueprint",
+  "name": "Polaris PowerPAC Library",
   "zip_release": true,
-  "filename": "ha_integration_domain.zip",
+  "filename": "polaris_powerpac.zip",
   "hide_default_branch": true,
   "homeassistant": "2026.12.0"
 }
