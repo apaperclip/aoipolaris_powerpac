@@ -1,0 +1,17 @@
+{
+  "domain": "polaris_powerpac",
+  "name": "Polaris PowerPAC Library",
+  "categories": [
+    "productivity_information.calendars_todos"
+  ],
+  "codeowners": [
+    "@apaperclip"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/apaperclip/polaris_powerpac_library",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/apaperclip/polaris_powerpac_library/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

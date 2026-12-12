@@ -2,7 +2,14 @@
   "id": "project-feature",
   "version": "1.0.0",
   "name": "Project requirements",
-  "description": "VS Code extensions this project requires for every contributor; see docs/development/CUSTOMIZATION.md.",
+  "description": "VS Code extensions this project requires for every contributor, and the pi agent's config from the host; see docs/development/CUSTOMIZATION.md.",
+  "mounts": [
+    {
+      "source": "${localEnv:HOME}/pi/library",
+      "target": "/home/vscode/.pi/agent",
+      "type": "bind"
+    }
+  ],
   "customizations": {
     "vscode": {
       "extensions": []
